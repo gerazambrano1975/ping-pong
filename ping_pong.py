@@ -61,6 +61,7 @@ lose2 = font.render('PLAYER 2 LOSE!', True, (180, 0, 0))
 speed_x = 3
 speed_y = 3
 
+#ciclo de juego
 while game:
     for e in event.get():
         if e.type == QUIT:
