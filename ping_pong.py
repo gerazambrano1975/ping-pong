@@ -36,7 +36,8 @@ class Player(GameSprite):
             self.rect.y += self.speed
 
 #Escena del juego:
-back = (200, 255, 255) # color de fondo (background)
+# color de fondo (background) cambie el color 
+back = (200, 255, 155) 
 win_width = 600
 win_height = 500
 window = display.set_mode((win_width, win_height))
